@@ -6,4 +6,4 @@ on:
 permissions: { contents: read }
 jobs:
   check:
-    uses: baobab-platform/shared/.github/workflows/enforce-action-pinning.yml@1401fe849b47268bc5a5ee113e74fa9dc451c717 # accepted private-registry Foundation
+    uses: baobab-platform/shared/.github/workflows/enforce-action-pinning.yml@375f7a08dc42ddc4ad4fcf9f8a66c8b92e87506b # accepted private-registry Foundation
